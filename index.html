@@ -3,136 +3,131 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Nardia makes quality music education accessible.">
+  <meta name="description" content="Nardia is a creative technology solutions company building websites, apps, creative tools and smarter workflows for businesses, creators and institutions.">
+  <meta name="theme-color" content="#b90038">
+  <meta property="og:title" content="Nardia | Creative Technology Solutions">
+  <meta property="og:description" content="Creative thinking. Thoughtful technology. Websites, apps and tools built around the people who use them.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://nardia.ng/">
   <link rel="apple-touch-icon" sizes="180x180" href="favicon/apple-touch-icon.png">
   <link rel="icon" type="image/png" sizes="32x32" href="favicon/favicon-32x32.png">
   <link rel="icon" type="image/png" sizes="16x16" href="favicon/favicon-16x16.png">
   <link rel="manifest" href="favicon/site.webmanifest">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans:wght@400;500&family=Tinos:ital,wght@0,400;1,400&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans:wght@400;500;600&family=Tinos:ital,wght@0,400;1,400&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
-  <title>Nardia | Music Education</title>
+  <title>Nardia | Creative Technology Solutions</title>
 </head>
 <body>
+  <a class="skip-link" href="#main">Skip to content</a>
   <header class="hero" id="top">
     <nav class="site-nav container" aria-label="Primary navigation">
-      <a class="brand" href="#top"><img src="images/nardia_logo.png" alt="Nardia"></a>
-      <button class="menu-toggle" type="button" aria-controls="site-menu" aria-expanded="false">Menu</button>
+      <a class="brand" href="#top" aria-label="Nardia home"><img src="images/figma/nardia-logo.svg" alt="Nardia" width="139" height="35"></a>
+      <button class="menu-toggle" type="button" aria-controls="site-menu" aria-expanded="false" hidden>Menu <span aria-hidden="true">+</span></button>
       <div class="nav-links" id="site-menu">
-        <a href="#about">About Us</a>
-        <a href="#how-it-works">How Nardia Works</a>
-        <a href="#waitlist">Log In</a>
-        <a href="#waitlist">Sign Up</a>
+        <a href="#about">About</a>
+        <a href="#services">What we do</a>
+        <a href="#work">Our work</a>
+        <a class="nav-contact" href="#contact">Let’s talk <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
       </div>
     </nav>
-
-    <section class="hero-slider container" aria-label="Nardia music education">
-      <div class="slides">
-        <article class="slide is-active" aria-hidden="false">
-          <img src="images/figma/hero-piano.jpg" alt="A musician playing piano">
-        </article>
-        <article class="slide" aria-hidden="true">
-          <img src="images/figma/hero-jazz.jpg" alt="A musician celebrating International Jazz Day">
-        </article>
-        <article class="slide" aria-hidden="true">
-          <img src="images/figma/hero-guitar.jpg" alt="A woman playing guitar">
-        </article>
+    <div class="hero-content container">
+      <h1>Creative thinking.<br><em>Thoughtful technology.</em></h1>
+      <div class="hero-bottom">
+        <p>We turn ideas into digital experiences that help people create, connect and work better.</p>
+        <a class="button button-light" href="#contact">Tell us what you’re building <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
       </div>
-      <h1>We are making quality<br>Music Education accessible</h1>
-      <div class="slide-dots" aria-label="Choose a hero image">
-        <button class="is-active" type="button" aria-label="Show slide 1" aria-current="true"></button>
-        <button type="button" aria-label="Show slide 2"></button>
-        <button type="button" aria-label="Show slide 3"></button>
-      </div>
-    </section>
+      <div class="hero-caption"><span>Creative technology solutions</span><a href="#services">Explore what we do <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M6 13l6 6 6-6"/></svg></a></div>
+    </div>
   </header>
 
-  <main>
-    <section class="content-area">
+  <main id="main">
+    <section class="about-section section" id="about" aria-labelledby="about-heading">
+      <div class="container about-layout">
+        <div class="about-copy">
+          <h2 id="about-heading">Good technology starts <em>with people.</em></h2>
+          <p>Nardia brings creative thinking and software development together. We build digital solutions for businesses, creators and institutions, with the people using them at the centre of every decision.</p>
+          <p>Our roots are in music education. Today, that same belief in making things more accessible shapes how we approach websites, applications and everyday workflows.</p>
+          <a class="text-link" href="#work">See what we’re building <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        </div>
+        <div class="people" aria-hidden="true">
+          <figure class="portrait coral"><img src="images/img_1.png" alt="" width="299" height="299" loading="lazy"></figure>
+          <figure class="portrait purple"><img src="images/img_3.png" alt="" width="299" height="299" loading="lazy"></figure>
+          <figure class="portrait blue"><img src="images/img_2.png" alt="" width="299" height="299" loading="lazy"></figure>
+          <figure class="portrait yellow"><img src="images/img_4.png" alt="" width="299" height="299" loading="lazy"></figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="services-section section container" id="services" aria-labelledby="services-heading">
+      <div class="section-intro">
+        <h2 id="services-heading">Ideas, made <em>useful.</em></h2>
+        <p>From a first idea to a better way of working, we bring design and engineering to the same table.</p>
+      </div>
+      <div class="services-list">
+        <article class="service"><h3>Websites &amp; applications</h3><div><p>Clear, considered websites and purpose-built applications that connect your business with the people it serves.</p><ul aria-label="Website and application services"><li>Web experiences</li><li>Product design</li><li>Custom software</li></ul></div></article>
+        <article class="service"><h3>Tools for creative people</h3><div><p>Digital tools for artists, educators and creative organisations. Less friction in the process, more room for the work that matters.</p><ul aria-label="Creative tool services"><li>Creative platforms</li><li>Learning experiences</li><li>Collaboration tools</li></ul></div></article>
+        <article class="service"><h3>Smarter workflows</h3><div><p>Practical automation and AI solutions that connect everyday tasks, reduce repetitive work and make information easier to use.</p><ul aria-label="Workflow services"><li>AI integration</li><li>Process automation</li><li>Connected systems</li></ul></div></article>
+      </div>
+    </section>
+
+    <section class="work-section section" id="work" aria-labelledby="work-heading">
       <div class="container">
-        <section class="about-card" id="about" aria-label="About Nardia">
-          <div class="people-column people-left">
-            <figure class="portrait coral"><img src="images/img_1.png" alt="Smiling music student"></figure>
-            <figure class="portrait blue"><img src="images/img_2.png" alt="Music student"></figure>
+        <div class="section-intro"><h2 id="work-heading">Rooted in creativity.<br><em>Built for real needs.</em></h2><p>Our work in music education brings our approach to life: understanding a complex process and making it easier to navigate.</p></div>
+        <article class="project">
+          <div class="project-image"><img src="images/figma/muson-piano.jpg" alt="A pianist at a grand piano" width="1200" height="1000" loading="lazy"><span>Music meets technology</span></div>
+          <div class="project-copy">
+            <h3>MUSON</h3>
+            <p class="project-subtitle">A more connected music education experience.</p>
+            <p>We’re developing a digital platform for MUSON that brings applications, assessments, results and certificates into a more connected journey for learners and staff.</p>
+            <p class="project-status">In development · Presentation prototype</p>
+            <a class="text-link" href="mailto:hello@nardia.ng?subject=Enquiry%20about%20Nardia%27s%20MUSON%20work">Talk to us about this project <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
           </div>
-          <div class="about-copy">
-            <p>Nardia is an innovative technology company dedicated to enhancing the music education in Africa through cutting-edge solutions that streamline workflows and optimize business processes.</p>
-            <img class="clef" src="images/g_cleft.png" alt="" aria-hidden="true">
-            <p>Our mission is to empower music educators, students, and institutions with relevant technology that fosters creativity, collaboration, and efficient management.</p>
-          </div>
-          <div class="people-column people-right">
-            <figure class="portrait purple"><img src="images/img_3.png" alt="Smiling music student"></figure>
-            <figure class="portrait yellow"><img src="images/img_4.png" alt="Music student"></figure>
-          </div>
-        </section>
+        </article>
+      </div>
+    </section>
 
-        <section class="partner-card" id="how-it-works">
-          <img class="hands hands-left" src="images/figma/ai-hands.png" alt="" aria-hidden="true">
-          <div class="partner-copy">
-            <img class="clef" src="images/g_cleft.png" alt="" aria-hidden="true">
-            <p>We partner with music education institutions to make music eduction accessible by improving their processes by leveraging AI technology, and making it easy to take exams, review results and get certifications.</p>
-          </div>
-          <img class="hands hands-right" src="images/figma/ai-hands.png" alt="" aria-hidden="true">
-        </section>
-
-        <section class="signup-card" id="waitlist" aria-labelledby="signup-heading">
-          <img class="signup-art art-left" src="images/left_d.png" alt="" aria-hidden="true">
-          <div class="signup-content">
-            <h2 id="signup-heading">Sign up to get updates from us</h2>
-            <form class="signup-form" action="#" method="post">
-              <label class="sr-only" for="email">Email Address</label>
-              <input id="email" name="email" type="email" placeholder="Email Address" autocomplete="email">
-            </form>
-          </div>
-          <img class="signup-art art-right" src="images/left_d.png" alt="" aria-hidden="true">
-        </section>
+    <section class="contact-section section" id="contact" aria-labelledby="contact-heading">
+      <div class="container contact-layout">
+        <h2 id="contact-heading">Have an idea?<br><em>Let’s make it work.</em></h2>
+        <div class="contact-copy"><p>A new product, a better website or a process that could be simpler. Tell us what you have in mind.</p><a class="button button-dark" href="mailto:hello@nardia.ng">Start a conversation <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><a class="email-link" href="mailto:hello@nardia.ng">hello@nardia.ng</a></div>
       </div>
     </section>
   </main>
 
   <footer class="site-footer">
-    <div class="footer-inner container">
-      <div class="footer-brand">
-        <img src="images/log_2.png" alt="Nardia">
-        <div class="social-links" aria-label="Social media">
-          <a href="#" aria-label="Facebook"><img src="images/facebook.png" alt=""></a>
-          <a href="#" aria-label="X"><img src="images/twitter.png" alt=""></a>
-          <a href="#" aria-label="Instagram"><img src="images/instag.png" alt=""></a>
-        </div>
-      </div>
-      <address><span>Contact:</span> <a href="tel:+2348133531634">+234 813 353 1634</a> <a href="mailto:Contact@nardia.ng">Contact@nardia.ng</a></address>
-      <a class="footer-waitlist" href="#waitlist">Join Our Waitlist <img src="images/mail_log.png" alt=""></a>
-    </div>
+    <div class="footer-main container"><div><a class="brand" href="#top" aria-label="Nardia home"><img src="images/figma/nardia-logo.svg" alt="Nardia" width="139" height="35" loading="lazy"></a><p>Creative thinking. Thoughtful technology.</p></div><address><a href="mailto:hello@nardia.ng">hello@nardia.ng</a><a href="tel:+2348133531634">+234 813 353 1634</a></address></div>
+    <div class="footer-bottom container"><span>© Nardia. All rights reserved.</span><a href="#top">Back to top <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V5M6 11l6-6 6 6"/></svg></a></div>
   </footer>
-
   <script>
     const menu = document.querySelector('.menu-toggle');
     const nav = document.querySelector('.nav-links');
+    const mobile = window.matchMedia('(max-width: 760px)');
+    menu.hidden = false;
+    document.documentElement.classList.add('js');
+    function closeMenu() {
+      menu.setAttribute('aria-expanded', 'false');
+      nav.classList.remove('is-open');
+    }
     menu.addEventListener('click', () => {
       const open = menu.getAttribute('aria-expanded') === 'true';
       menu.setAttribute('aria-expanded', String(!open));
       nav.classList.toggle('is-open', !open);
     });
-
-    const slides = [...document.querySelectorAll('.slide')];
-    const dots = [...document.querySelectorAll('.slide-dots button')];
-    let activeSlide = 0;
-    function showSlide(index) {
-      activeSlide = (index + slides.length) % slides.length;
-      slides.forEach((slide, i) => {
-        const active = i === activeSlide;
-        slide.classList.toggle('is-active', active);
-        slide.setAttribute('aria-hidden', String(!active));
-      });
-      dots.forEach((dot, i) => {
-        const active = i === activeSlide;
-        dot.classList.toggle('is-active', active);
-        dot.setAttribute('aria-current', active ? 'true' : 'false');
-      });
-    }
-    dots.forEach((dot, i) => dot.addEventListener('click', () => showSlide(i)));
-    window.setInterval(() => showSlide(activeSlide + 1), 6000);
+    nav.addEventListener('click', (event) => {
+      if (event.target.closest('a')) closeMenu();
+    });
+    document.addEventListener('keydown', (event) => {
+      if (event.key === 'Escape' && menu.getAttribute('aria-expanded') === 'true') {
+        closeMenu();
+        menu.focus();
+      }
+    });
+    document.addEventListener('click', (event) => {
+      if (!event.target.closest('.site-nav')) closeMenu();
+    });
+    mobile.addEventListener('change', closeMenu);
   </script>
 </body>
 </html>
